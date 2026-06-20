@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "Discord",
+  "version": "1.0.0",
+  "description": "Read Discord channels and threads via DiscordChatExporter",
+  "author": { "name": "seekdtruth" },
+  "server": {
+    "type": "node",
+    "entry_point": "index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/index.js"]
+    }
+  },
+  "tools": [
+    { "name": "list_guilds", "description": "List allowed Discord servers" },
+    { "name": "list_channels", "description": "List channels in a Discord server" },
+    { "name": "list_threads", "description": "List threads in a channel" },
+    { "name": "get_channel_info", "description": "Get metadata about a channel" },
+    { "name": "get_messages", "description": "Fetch messages from a channel or thread" },
+    { "name": "export_channel", "description": "Export a channel to a local file" }
+  ]
+}
