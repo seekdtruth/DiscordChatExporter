@@ -14,3 +14,7 @@ TestResults/
 # MCP server — local config and generated exports (never commit)
 mcp-settings.json
 discord-exports/
+
+# DXT build artifacts
+dxt/bin/
+discord-mcp.dxt
